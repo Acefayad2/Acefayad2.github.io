@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f7f7fb;
+  margin: 0;
+  padding: 2rem;
+}
+
+.card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+a {
+  color: #0f766e;
+}
